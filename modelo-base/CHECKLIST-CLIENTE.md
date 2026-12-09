@@ -1,7 +1,7 @@
 # Checklist de Onboarding — Novo Cliente Barbearia
 
-Use este guia após o cliente aprovar a prévia e fechar o pacote (**R$ 397 implantação + R$ 49/mês**).
-Prazo combinado: **até 5 dias úteis** após o cliente enviar os materiais abaixo.
+Use este guia após o cliente aprovar a prévia e fechar o pacote (**R$ 397 implantação + R$ 27/mês** com hospedagem, domínio e qualquer manutenção no site inclusos, com prazo de **3 dias corridos** por ajuste).
+Prazo de entrega combinado: **4 dias corridos** após o cliente enviar os materiais abaixo.
 
 ---
 
@@ -16,7 +16,7 @@ Envie esta lista simples assim que ele fechar:
 - [ ] **Horários de funcionamento** (dias da semana, sábado, domingo/feriados)
 - [ ] **6 fotos reais** (do Instagram ou do celular: cortes, barba, fachada/cadeiras, equipe)
 - [ ] **3 avaliações reais do Google** (ou print/link da ficha do Google para copiar os melhores comentários)
-- [ ] **Domínio desejado** (ex.: `barbeariadosilva.com.br` — ~R$ 40/ano no Registro.br no nome/CPF ou CNPJ do cliente)
+- [ ] **Nome desejado para o link do site (domínio)** (já incluso no plano mensal de R$ 27/mês)
 
 ---
 
